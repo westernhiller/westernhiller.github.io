@@ -3,14 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prism Fall / 彩棱坠落</title>
-<style>body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:720px;margin:3rem auto;padding:0 1rem;line-height:1.6;color:#e5e1eb;background:#13131a}h1{font-size:1.8rem}a{color:#c5c0ff}</style>
+<title>Westernhiller — Independent Games / 独立游戏</title>
+<meta name="description" content="Westernhiller makes independent mobile games: Prism Fall, a six-direction gravity match-3, and Fingertip Marksman, a camera gesture target-shooting game.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23e02424'/%3E%3Ccircle cx='50' cy='50' r='32' fill='%23ffffff'/%3E%3Ccircle cx='50' cy='50' r='18' fill='%23e02424'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23ffffff'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#13131a;--card:#1c1c26;--line:#2c2c3a;--text:#eceaf2;--muted:#a7a3b8;--accent:#c5c0ff}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:radial-gradient(1000px 500px at 50% -10%,#262640 0%,var(--bg) 60%);color:var(--text);line-height:1.6;min-height:100vh}
+.wrap{max-width:880px;margin:0 auto;padding:3.5rem 1.25rem 3rem}
+header{text-align:center;margin-bottom:2.75rem}
+.wordmark{font-size:2rem;font-weight:800;letter-spacing:.28em;margin:0}
+.wordmark span{color:var(--accent)}
+.tagline{color:var(--muted);margin:.6rem 0 0;letter-spacing:.12em;font-size:.95rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.art{height:170px;display:flex;align-items:center;justify-content:center}
+.art-prism{background:linear-gradient(135deg,#2b2a5e 0%,#5b3a8e 45%,#b04a7a 80%,#e08a4c 100%)}
+.art-marksman{background:linear-gradient(180deg,#1d3a6e 0%,#7a4a6e 45%,#e07a2e 78%,#f5a623 100%)}
+.body{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;flex:1}
+h2{margin:0;font-size:1.35rem}
+h2 .zh{color:var(--muted);font-weight:600;font-size:1.05rem;margin-left:.4rem}
+.badge{display:inline-block;align-self:flex-start;margin:.7rem 0 .2rem;padding:.14rem .65rem;border-radius:999px;font-size:.78rem;letter-spacing:.06em;border:1px solid var(--line);color:var(--accent);background:rgba(197,192,255,.08)}
+p{margin:.55rem 0;color:#d8d5e4}
+p.zh{color:var(--muted)}
+.links{margin-top:auto;padding-top:1rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+footer{text-align:center;color:var(--muted);margin-top:3rem;font-size:.92rem}
+footer p{margin:.3rem 0;color:var(--muted)}
+</style>
 </head>
 <body>
-<h1>Prism Fall · 彩棱坠落</h1>
+<div class="wrap">
+<header>
+<h1 class="wordmark">WESTERN<span>HILLER</span></h1>
+<p class="tagline">INDEPENDENT GAMES · 独立游戏</p>
+</header>
+<main class="grid">
+<section class="card">
+<div class="art art-prism" aria-hidden="true">
+<svg width="110" height="100" viewBox="0 0 110 100"><polygon points="55,6 104,92 6,92" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" opacity=".92"/><line x1="55" y1="6" x2="55" y2="92" stroke="#fff" stroke-width="3" opacity=".55"/><line x1="55" y1="92" x2="16" y2="92" stroke="#ffd166" stroke-width="4"/><line x1="55" y1="92" x2="94" y2="92" stroke="#6ee7ff" stroke-width="4"/></svg>
+</div>
+<div class="body">
+<h2>Prism Fall<span class="zh">彩棱坠落</span></h2>
+<span class="badge">CLOSED TESTING · 内测中</span>
 <p>A six-direction gravity match-3 puzzle game. Tilt, slide, and chain combos!</p>
-<p>六向重力消除游戏：倾斜手机切换重力，滑动连锁消除。</p>
-<p><a href="privacy.html">Privacy Policy / 隐私政策</a></p>
+<p class="zh">六向重力消除游戏：倾斜手机切换重力，滑动连锁消除。</p>
+<div class="links"><a href="privacy.html">Privacy Policy / 隐私政策</a></div>
+</div>
+</section>
+<section class="card">
+<div class="art art-marksman" aria-hidden="true">
+<svg width="110" height="110" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#e02424"/><circle cx="50" cy="50" r="31" fill="#fff"/><circle cx="50" cy="50" r="19" fill="#e02424"/><circle cx="50" cy="50" r="8" fill="#fff"/><path d="M6 6h16M6 6v16M94 6H78M94 6v16M6 94h16M6 94V78M94 94H78M94 94V78" stroke="#22d3ee" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+</div>
+<div class="body">
+<h2>Fingertip Marksman<span class="zh">一指神枪</span></h2>
+<span class="badge">COMING SOON · 即将上线</span>
+<p>Aim with your finger, curl to fire — a camera gesture target-shooting game. Your hand is the controller.</p>
+<p class="zh">伸指瞄准、勾指发射——用前置摄像头手势玩的体感打靶游戏，手就是控制器。</p>
+<div class="links"><a href="fingertip-marksman-privacy.html">Privacy Policy / 隐私政策</a></div>
+</div>
+</section>
+</main>
+<footer>
 <p>Contact: <a href="mailto:fingertiphunter@westhiller.cv">fingertiphunter@westhiller.cv</a></p>
+<p>© 2026 Westernhiller</p>
+</footer>
+</div>
 </body>
 </html>
